@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 25px;
+  font-size: 14px;
+}
+
+.nav-left a, .nav-right a {
+  margin-right: 15px;
+  text-decoration: none;
+  color: #202124;
+}
+
+.nav-right img {
+  width: 30px;
+  height: 30px;
+  margin-left: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+/* Logo */
+.logo-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 100px;
+}
+
+.logo-container img {
+  width: 272px;
+  height: auto;
+}
+.country {
+  background: #f2f2f2;
+  padding: 12px 30px;
+  font-size: 14px;
+  color: #5f6368;
+  position: absolute;
+  bottom: 40px; 
+  width: 100%;
+  text-align:left;
+}
+
+
+/* Search */
+.search-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 30px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  width: 580px;
+  max-width: 90%;
+  padding: 10px 15px;
+  border: 1px solid #dfe1e5;
+  border-radius: 24px;
+  background: #fff;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.search-box:hover {
+  box-shadow: 0 1px 6px rgba(32, 33, 36, 0.28);
+}
+
+.search-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  padding: 5px 10px;
+}
+
+.search-icon {
+  width: 18px;
+  margin-right: 10px;
+  opacity: 0.5;
+}
+
+.mic-icon, .lens-icon, .camera-icon, .ai-icon {
+  width: 24px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+.ai-icon {
+  width: 26px;
+  margin-left: 10px;
+  cursor: pointer;
+  filter: invert(0%);  /* light mode lo normal */
+}
+
+.dark .ai-icon {
+  filter: invert(100%); /* dark mode lo white la kanipistundi */
+}
+
+
+.buttons {
+  margin-top: 25px;
+}
+
+.buttons button {
+  background: #f8f9fa;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  padding: 10px 20px;
+  margin: 5px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.buttons button:hover {
+  border: 1px solid #aaa;
+}
+
+/* Languages */
+.languages {
+  margin-top: 20px;
+  font-size: 13px;
+}
+
+.languages a {
+  margin: 0 5px;
+  text-decoration: none;
+  color: #1a0dab;
+}
+
+/* Country strip */
+.country {
+  background: #f2f2f2;
+  padding: 12px 30px;
+  font-size: 14px;
+  color: #5f6368;
+  padding: 10px 0;
+  border-bottom: 1px solid #dadce0;
+}
+
+/* Footer */
+.footer {
+  background: #f2f2f2;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-top: auto;
+}
+.footer a {
+  margin-right: 20px;
+  text-decoration: none;
+  color: #202124;
+}
+.dark .buttons button {
+  background: #303134;
+  color: #e8eaed;
+  border: 1px solid #5f6368;
+}
+
+.dark .footer,
+.dark .country {
+  background: #171717;
+  color: #9aa0a6;
+}
